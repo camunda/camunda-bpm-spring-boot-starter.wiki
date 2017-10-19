@@ -1,12 +1,10 @@
-Releasing the minor version
-
 ## Update versions
 
 When releasing minor version of Spring Boot Starter, we should always include the latest minor version of Camunda BPM available at this moment. For this, check the value of property `camunda.version` in [pom.xml](https://github.com/camunda/camunda-bpm-spring-boot-starter/blob/master/pom.xml).
 
 Also consider updating to the newest version of Spring Boot. If simply updating dependency breaks some tests, then discuss the necessity of update with the project lead.
 
-After this update (Versions Compatibility matrix)[https://stage.docs.camunda.org/manual/develop/user-guide/spring-boot-integration/version-compatibility/].
+After this update [Versions Compatibility matrix](https://stage.docs.camunda.org/manual/develop/user-guide/spring-boot-integration/version-compatibility/).
 
 ## Adjust and migrate Getting Started guide
 
@@ -25,22 +23,26 @@ Write the [Update Guide](https://stage.docs.camunda.org/manual/develop/update/sp
 Ensure that previous CI-build of [camunda-spring-boot-starter-DISTRO Job](https://cambpm.ci.camunda.cloud/view/all/job/7.8/job/camunda-spring-boot-starter-DISTRO/) was green - no compilation or test failures. (Note: CI-build does not have "Release #..." comment.
 
 Trigger "Release":
-RELEASE_VERSION: 2.3.0
-DEVELOPMENT_VERSION: 2.4.0-SNAPSHOT
-PUSH_CHANGES: true (default)	
-USE_LOCAL_CHECKOUT: false (default)
-SKIP_DEPLOY_TO_MAVEN_CENTRAL: false (default)
-SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false (default)
+`RELEASE_VERSION: 2.3.0`
+`DEVELOPMENT_VERSION: 2.4.0-SNAPSHOT`
+`PUSH_CHANGES: true (default)	`
+`USE_LOCAL_CHECKOUT: false (default)`
+`SKIP_DEPLOY_TO_MAVEN_CENTRAL: false (default)`
+`SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false (default)`
 
 ## Release JIRA
 
+to be described...
+
 ## Release Maven Central
+
+to be described...
 
 ## Release the Staged Docs
 
-## Release the Getting Started
+Run following Jobs:
+* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/
+* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-develop)/
+* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(get-started)/
 
 ## Publish a blog post
-
-
-to be continued...
