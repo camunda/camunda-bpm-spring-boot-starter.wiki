@@ -1,6 +1,6 @@
 Releasing the minor version
 
-## Update Versions
+## Update versions
 
 When releasing minor version of Spring Boot Starter, we should always include the latest minor version of Camunda BPM available at this moment. For this, check the value of property `camunda.version` in [pom.xml](https://github.com/camunda/camunda-bpm-spring-boot-starter/blob/master/pom.xml).
 
@@ -20,8 +20,27 @@ Perform the actions described in [Platform Minor Release doc](https://github.com
 
 Write the [Update Guide](https://stage.docs.camunda.org/manual/develop/update/spring-boot-starter/) if needed. Ideally, there must be something there already in case not backward compatible changes were made to the codebase.
 
-## Run release job
+## Run release build
+
+Ensure that previous CI-build of [camunda-spring-boot-starter-DISTRO Job](https://cambpm.ci.camunda.cloud/view/all/job/7.8/job/camunda-spring-boot-starter-DISTRO/) was green - no compilation or test failures. (Note: CI-build does not have "Release #..." comment.
+
+Trigger "Release":
+RELEASE_VERSION: 2.3.0
+DEVELOPMENT_VERSION: 2.4.0-SNAPSHOT
+PUSH_CHANGES: true (default)	
+USE_LOCAL_CHECKOUT: false (default)
+SKIP_DEPLOY_TO_MAVEN_CENTRAL: false (default)
+SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false (default)
+
+## Release JIRA
+
+## Release Maven Central
+
+## Release the Staged Docs
+
+## Release the Getting Started
+
+## Publish a blog post
+
 
 to be continued...
-
-
