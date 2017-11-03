@@ -20,9 +20,10 @@ Write the [Update Guide](https://stage.docs.camunda.org/manual/develop/update/sp
 
 ## Run release build
 
-Ensure that previous CI-build of [camunda-spring-boot-starter-DISTRO Job](https://cambpm.ci.camunda.cloud/view/all/job/7.8/job/camunda-spring-boot-starter-DISTRO/) was green - no compilation or test failures. (Note: CI-build does not have "Release #..." comment.
+Check in [CamBPM Jenkins](https://cambpm.ci.camunda.cloud/view/all/job/camunda-bpm-github-orga/job/camunda-bpm-spring-boot-starter/) that the previous CI-build for the chosen branch, eg. master is green - no compilation or test failures.
 
-Trigger "Release":
+Trigger the 'Build Job with Parameters' button with following settings:
+`RELEASE: true`
 `RELEASE_VERSION: 2.3.0`
 `DEVELOPMENT_VERSION: 2.4.0-SNAPSHOT`
 `PUSH_CHANGES: true (default)	`
