@@ -17,4 +17,4 @@ Push the branch to GitHub
 ```shell
 git push --set-upstream origin <branch>
 ```
-After the branch has been pushed, a new CI job for it is created automatically.
+After the branch has been pushed, a new CI/Release job for it is created automatically.
