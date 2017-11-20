@@ -12,7 +12,21 @@ Perform the actions described in [Platform Minor Release doc](https://github.com
 
 ## Adjust and migrate examples
 
-Perform the actions described in [Platform Minor Release doc](https://github.com/camunda/camunda-bpm-platform/wiki/Perfoming-a-Minor-Release#adjust-and-migrate-examples) for [Spring Boot examples](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter).
+Test and adjust the existing [Spring Boot examples](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter) for the new minor release. Do the following steps for this.
+
+* Clone the Git Repository https://github.com/camunda/camunda-bpm-examples
+* Adjust following properties in the Maven pom.xml of the current example
+    * `camunda.version`, where present - latest minor version of Camunda BPM. NB. If the example is for EE features, the version must contain `-ee` suffix.
+    * `spring.boot.version` - the same Spring Boot version used to build Spring Boot Starter, see [pom.xml] (https://github.com/camunda/camunda-bpm-spring-boot-starter/blob/master/pom.xml#L27)
+    * `camunda.spring.boot.starter.version`
+* Follow the README of the current example to test it
+* Run JUnit tests manually, if present
+* Push the changes to the master branch
+* Do the steps before for all examples
+
+Create a tag for the minor release version
+
+Optional: Create a new branch for the minor release to push all the changes to the branch and merge it to master when the new minor release exists. This allow to have the examples runnable until the release is finished.
 
 ## Write the Update Guide
 
@@ -30,6 +44,16 @@ Trigger the 'Build Job with Parameters' button with following settings:
 - `USE_LOCAL_CHECKOUT: false (default)`
 - `SKIP_DEPLOY_TO_MAVEN_CENTRAL: false (default)`
 - `SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false (default)`
+
+## Test the build
+
+To test the build [the examples](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter) can be used:
+
+* [`example-simple`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-simple) to test simple starter
+* [`example-web`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-web) to test REST starter
+* [`example-webapp`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-webapp-ee) to test webapps starter
+* [`example-webapp-ee`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-webapp-ee) to test EE webapps starter
+* [`example-war`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-war) to test building WAR for standalone Web container
 
 ## Release JIRA
 
