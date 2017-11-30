@@ -57,11 +57,22 @@ To test the build [the examples](https://github.com/camunda/camunda-bpm-examples
 
 ## Release JIRA
 
-to be described...
+Go to the appropriate version in JIRA and press the Release button (can be done by JIRA admins only). E.g. https://app.camunda.com/jira/browse/CAM/fixforversion/14993 .
 
 ## Release Maven Central
 
-to be described...
+After the Release job successfully ran, we will have new staging Maven repository in Maven Central.
+In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
+
+1. Go to Maven Central and login using the credentials found in our Confluence
+2. On the left side, click on the 'Staging Repositories' link.
+3. After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
+4. Mark the repository you want to release.
+For Example:
+org.camunda.bpm.springboot.project:camunda-bpm-spring-boot-starter-root:2.3.0
+5. Click on 'Release' at the menu on top of the list. A window will pop up were you can enter a description but it is not necessary. Activate 'Drop repository after release automatically'. Then proceed.
+
+Done.
 
 ## Release the Staged Docs
 
