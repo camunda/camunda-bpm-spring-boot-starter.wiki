@@ -82,3 +82,7 @@ Run following Jobs:
 * https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(get-started)/
 
 ## Publish a blog post
+
+## Adjust platform version
+
+After everything is finish for the release we need to return back the platform version to the current SNAPSHOT. That way we will continue to test the spring boot starter with the latest changes from the platform.
