@@ -77,9 +77,8 @@ Done.
 ## Release the Staged Docs
 
 Run following Jobs:
-* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-latest)/
-* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(manual-develop)/
-* https://app.camunda.com/jenkins/view/camunda%20docs/job/camunda-docs-release%20(get-started)/
+* https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(manual-latest)/
+* https://cambpm.ci.camunda.cloud/view/Docs/job/docs/job/camunda-docs-release%20(get-started)/
 
 ## Publish a blog post
 
