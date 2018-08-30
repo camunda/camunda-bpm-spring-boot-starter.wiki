@@ -53,7 +53,6 @@ To test the build [the examples](https://github.com/camunda/camunda-bpm-examples
 * [`example-web`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-web) to test REST starter
 * [`example-webapp`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-webapp) to test webapps starter
 * [`example-webapp-ee`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-webapp-ee) to test EE webapps starter
-* [`example-war`](https://github.com/camunda/camunda-bpm-examples/tree/master/spring-boot-starter/example-war) to test building WAR for standalone Web container
 
 ## Release JIRA
 
