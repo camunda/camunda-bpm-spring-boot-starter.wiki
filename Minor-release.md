@@ -34,7 +34,7 @@ Write the [Update Guide](https://stage.docs.camunda.org/manual/develop/update/sp
 
 ## Run release build
 
-Check in [CamBPM Jenkins](https://cambpm.ci.camunda.cloud/job/camunda-github-org/job/camunda-bpm-spring-boot-starter/) that the previous CI-build for the chosen branch, eg. master, is green - no compilation or test failures.
+Check in [CamBPM Jenkins](https://ci.cambpm.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-bpm-spring-boot-starter/) that the previous CI-build for the chosen branch, eg. master, is green - no compilation or test failures.
 
 Trigger the 'Build Job with Parameters' button with following settings:
 - `RELEASE: true`
