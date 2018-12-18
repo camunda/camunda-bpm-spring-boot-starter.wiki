@@ -85,7 +85,7 @@ Run following Jobs:
 
 After everything is finish for the release we need to return back the platform version to the current SNAPSHOT. That way we will continue to test the spring boot starter with the latest changes from the platform.
 
-**Patch release**
+# **Patch release**
 
 1. Create a branch with the changed snapshot version. 
 Example for 3.2.1 patch, create 3.2 branch with 3.2.1-SNAPSHOT version
