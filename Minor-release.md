@@ -81,6 +81,8 @@ Run following Jobs:
 
 ## Publish a blog post
 
+In case of patch releases only if the patch has significant bug fixes.
+
 ## Announce the release
 
 Trigger Michael Schoettes or Marketing to make a mailing and post it on social media (if needed).
