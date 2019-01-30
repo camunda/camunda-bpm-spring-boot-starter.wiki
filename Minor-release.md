@@ -81,6 +81,10 @@ Run following Jobs:
 
 ## Publish a blog post
 
+## Announce the release
+
+Trigger Michael Schoettes or Marketing to make a mailing and post it on social media (if needed).
+
 ## Adjust platform version
 
 After everything is finish for the release we need to return back the platform version to the current SNAPSHOT. That way we will continue to test the spring boot starter with the latest changes from the platform.
@@ -90,4 +94,4 @@ After everything is finish for the release we need to return back the platform v
 1. Create a branch with the changed snapshot version. 
 Example for 3.2.1 patch, create 3.2 branch with 3.2.1-SNAPSHOT version
 Here is commit exmple: https://github.com/camunda/camunda-bpm-spring-boot-starter/commit/46974bb6e14732b21b4471ae91a34fecd6ce7dd8
-2. Perform the release steps similar to minor release
+2. Follow the *Minor Release* guide, starting in the section *Run release build*
