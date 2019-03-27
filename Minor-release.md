@@ -1,8 +1,8 @@
 ## Update versions
 
-When releasing minor version of Spring Boot Starter, we should always include the latest minor version of Camunda BPM available at this moment. For this, check the value of property `camunda.version` in [pom.xml](https://github.com/camunda/camunda-bpm-spring-boot-starter/blob/master/pom.xml).
+When releasing a minor version of Spring Boot Starter, we should always include the latest minor version of Camunda BPM available at this moment. For this, check the value of property `camunda.version` in [pom.xml](https://github.com/camunda/camunda-bpm-spring-boot-starter/blob/master/pom.xml).
 
-Also consider updating to the newest version of Spring Boot. If simply updating dependency breaks some tests, then discuss the necessity of update with the project lead.
+Also, consider updating to the newest version of Spring Boot. If simply updating dependency breaks some tests, then discuss the necessity of update with the project lead.
 
 After this update [Versions Compatibility matrix](https://stage.docs.camunda.org/manual/develop/user-guide/spring-boot-integration/version-compatibility/).
 
@@ -34,7 +34,7 @@ Write the [Update Guide](https://stage.docs.camunda.org/manual/develop/update/sp
 
 ## Run release build
 
-Check in [CamBPM Jenkins](https://ci.cambpm.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-bpm-spring-boot-starter/) that the previous CI-build for the chosen branch, eg. master, is green - no compilation or test failures.
+Check in [CamBPM Jenkins](https://ci.cambpm.camunda.cloud/view/Sideprojects/job/camunda-github-org/job/camunda-bpm-spring-boot-starter/) that the previous CI-build for the chosen branch, e.g. master, is green - no compilation or test failures.
 
 Trigger the 'Build Job with Parameters' button with following settings:
 - `RELEASE: true`
@@ -44,6 +44,8 @@ Trigger the 'Build Job with Parameters' button with following settings:
 - `USE_LOCAL_CHECKOUT: false (default)`
 - `SKIP_DEPLOY_TO_MAVEN_CENTRAL: false (default)`
 - `SKIP_DEPLOY_TO_CAMUNDA_NEXUS: false (default)`
+- `CAMBPM_VERSION: 7.8.0` - the Camunda platform version against which the Spring Boot Starter will be built
+- `NEXT_CAMBPM_VERSION: 7.9.0-SNAPSHOT`- the next development version of Camunda platform. That way we will continue to test the spring boot starter with the latest changes from the platform after the release.
 
 ## Test the build
 
@@ -87,9 +89,6 @@ In case of patch releases only if the patch has significant bug fixes.
 
 Trigger Michael Schoettes or Marketing to make a mailing and post it on social media (if needed).
 
-## Adjust platform version
-
-After everything is finish for the release we need to return back the platform version to the current SNAPSHOT. That way we will continue to test the spring boot starter with the latest changes from the platform.
 
 # **Patch release**
 
