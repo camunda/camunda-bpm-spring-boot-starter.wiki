@@ -65,7 +65,7 @@ Go to the appropriate version in JIRA and press the Release button (can be done 
 After the Release job successfully ran, we will have new staging Maven repository in Maven Central.
 In order to make them publicly available, we need to manually close the staging repositories and release the artifacts.
 
-1. Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/pages/viewpage.action?spaceKey=camBPM&title=Accounts)
+1. Go to [Maven Central](https://oss.sonatype.org/) and login using the credentials found in our [Confluence](https://app.camunda.com/confluence/display/camBPM/Maven+Central+Release)
 2. On the left side, click on the 'Staging Repositories' link.
 3. After it has been loaded, scroll down to the bottom of the list. You should find the relevant Camunda staging repositories there.
 4. Mark the repository you want to release.
